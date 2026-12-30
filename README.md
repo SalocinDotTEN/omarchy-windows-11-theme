@@ -94,3 +94,7 @@ To change a shortcut, add `o.rebind(...)` lines to `~/.config/hypr/bindings.lua`
 ## Optional: real Segoe UI
 
 Segoe UI is proprietary. The AUR package `ttf-ms-win11-auto` pulls it from Microsoft's Windows 11 image. The download is large and it's covered by Microsoft's licence. Omarchy's shell doesn't need it.
+
+## Credits
+
+Built with [SureThing](https://surething.io/invitation?ref=QAN6KQDP&utm_source=invitation&utm_medium=copy_link&utm_campaign=copy_link) (referral link).
