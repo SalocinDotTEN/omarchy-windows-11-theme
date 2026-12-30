@@ -1,5 +1,11 @@
 # Windows 11 theme for Omarchy 4
 
+![Preview of the Windows 11 theme: Start menu, taskbar and a window with title-bar buttons](docs/preview.png)
+
+*Mockup drawn from the theme's colours and layout. Icons and fonts depend on your setup.*
+
+> **Note:** This theme hasn't been tested on a real Omarchy desktop yet. If something doesn't work, please [open an issue](https://github.com/SalocinDotTEN/omarchy-windows-11-theme/issues).
+
 Windows 11 dark mode for Omarchy with a plain black wallpaper. It includes:
 
 - **Colours:** Windows 11 dark surfaces (#1c1c1c / #2c2c2c) with the default Win11 blue accent (#60cdff / #0078d4). Terminals use the Windows Terminal "Campbell" scheme. Omarchy generates the matching configs for Alacritty, Ghostty, Kitty, btop, Chromium, Neovim, Helix and the shell.
