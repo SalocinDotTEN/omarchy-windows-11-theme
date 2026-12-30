@@ -1,0 +1,27 @@
+# Windows 11 Start menu - Pinned apps (one desktop-file id per line, top-left first).
+# Find ids with:  ls /usr/share/applications ~/.local/share/applications
+# Apps that aren't installed are skipped; empty slots fill with other apps A-Z.
+chromium
+google-chrome
+firefox
+org.gnome.Nautilus
+Alacritty
+com.mitchellh.ghostty
+kitty
+code
+visual-studio-code
+typora
+obsidian
+spotify
+signal-desktop
+1password
+libreoffice-startcenter
+org.gnome.Calculator
+org.gnome.TextEditor
+btop
+mpv
+imv
+localsend
+com.obsproject.Studio
+steam
+Docker

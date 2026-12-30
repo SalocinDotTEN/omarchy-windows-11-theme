@@ -1,0 +1,29 @@
+{
+  "position": "bottom",
+  "transparent": false,
+  "centerAnchor": "",
+  "layout": {
+    "left": [
+      { "id": "win11.start" },
+      { "id": "omarchy.workspaces" }
+    ],
+    "center": [],
+    "right": [
+      { "id": "omarchy.weather" },
+      { "id": "omarchy.tray" },
+      { "id": "omarchy.indicators" },
+      { "id": "omarchy.system-update" },
+      { "id": "omarchy.keyboard-layout" },
+      { "id": "omarchy.network" },
+      { "id": "omarchy.bluetooth" },
+      { "id": "omarchy.audio" },
+      { "id": "omarchy.power" },
+      {
+        "id": "omarchy.clock",
+        "format": "h:mm AP  dd/MM/yyyy",
+        "formatAlt": "dddd, d MMMM yyyy",
+        "verticalFormat": "HH\n\u2014\nmm"
+      }
+    ]
+  }
+}

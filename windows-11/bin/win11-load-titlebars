@@ -1,0 +1,19 @@
+#!/bin/bash
+# Load the hyprbars plugin (Windows-style title bars with minimize / maximize / close)
+# once per session, then reload Hyprland so the theme can configure its buttons.
+# Safe to call on every config reload: it only tries once per login.
+
+lock="${XDG_RUNTIME_DIR:-/tmp}/win11-titlebars.tried"
+[[ -f $lock ]] && exit 0
+touch "$lock"
+
+command -v hyprpm >/dev/null || exit 0
+
+if ! hyprctl plugin list 2>/dev/null | grep -qi hyprbars; then
+  hyprpm reload -n >/dev/null 2>&1 || exit 0
+fi
+
+sleep 0.5
+if hyprctl plugin list 2>/dev/null | grep -qi hyprbars; then
+  hyprctl reload >/dev/null 2>&1
+fi

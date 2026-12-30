@@ -1,0 +1,9 @@
+#!/bin/bash
+# Windows 11 Win+Shift+Left/Right: move the active window to the neighbouring monitor.
+# Usage: win11-move-to-monitor l|r
+
+dir="${1:-r}"
+[[ $dir == l || $dir == r ]] || { echo "Usage: win11-move-to-monitor l|r" >&2; exit 1; }
+
+out=$(hyprctl dispatch "hl.dsp.window.move({ monitor = \"$dir\" })" 2>&1)
+[[ $out == ok* ]] || hyprctl dispatch movewindow "mon:$dir" >/dev/null 2>&1

@@ -1,0 +1,25 @@
+#!/bin/bash
+# Windows 11 "Show desktop" (Win+D / Win+M) for Hyprland.
+# First press: remember the current workspace and jump to an empty one.
+# Second press (while still on that empty desktop): jump back.
+
+state="${XDG_RUNTIME_DIR:-/tmp}/win11-show-desktop"
+
+focus_workspace() {
+  local target="$1" out
+  out=$(hyprctl dispatch "hl.dsp.focus({ workspace = \"$target\" })" 2>&1)
+  [[ $out == ok* ]] || hyprctl dispatch workspace "$target" >/dev/null 2>&1
+}
+
+active=$(hyprctl -j activeworkspace)
+current_id=$(jq -r '.id' <<<"$active")
+current_windows=$(jq -r '.windows' <<<"$active")
+
+if [[ -f $state && $current_windows == 0 ]]; then
+  previous=$(cat "$state")
+  rm -f "$state"
+  focus_workspace "$previous"
+else
+  echo "$current_id" >"$state"
+  focus_workspace "empty"
+fi
